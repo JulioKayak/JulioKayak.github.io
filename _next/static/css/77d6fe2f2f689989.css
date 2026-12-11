@@ -1,0 +1,1 @@
+.NotFoundPage{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.25rem;padding:1.5rem;text-align:center;.code{font-size:6rem;line-height:1}.message{font-size:1.25rem;font-style:italic}.home{margin-top:1rem;font-size:1.5rem}@media (min-width:768px){.code{font-size:9rem}.message{font-size:1.75rem}}}

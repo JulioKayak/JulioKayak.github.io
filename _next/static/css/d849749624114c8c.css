@@ -1,0 +1,1 @@
+.customLink{transition:transform .4s ease,color .4s ease;&:active{color:#7fffd4}@media (hover:hover){&:hover{color:#7fffd4;transform:scale(1.1)}}}
